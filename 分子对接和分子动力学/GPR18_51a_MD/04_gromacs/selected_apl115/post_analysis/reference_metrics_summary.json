@@ -1,0 +1,42 @@
+{
+  "window_ns": [
+    80,
+    100
+  ],
+  "sample_interval_ps": 100,
+  "frames_per_replicate": 201,
+  "protein_Rg": "GROMACS gmx gyrate, Protein selection, mass weighting",
+  "protein_SASA": "GROMACS gmx sasa, Protein surface and Protein output, 0.14 nm probe, 24 dots per sphere; excludes ligand and lipid atoms from occlusion, so it is not aqueous exposure in the bilayer",
+  "replicates": {
+    "rep1": {
+      "Rg_nm": {
+        "mean": 2.0924,
+        "frame_sd": 0.0075
+      },
+      "isolated_protein_SASA_nm2": {
+        "mean": 168.851,
+        "frame_sd": 2.4892
+      }
+    },
+    "rep2": {
+      "Rg_nm": {
+        "mean": 2.1024,
+        "frame_sd": 0.0053
+      },
+      "isolated_protein_SASA_nm2": {
+        "mean": 162.4816,
+        "frame_sd": 2.1783
+      }
+    },
+    "rep3": {
+      "Rg_nm": {
+        "mean": 2.0773,
+        "frame_sd": 0.008
+      },
+      "isolated_protein_SASA_nm2": {
+        "mean": 163.8428,
+        "frame_sd": 2.1017
+      }
+    }
+  }
+}

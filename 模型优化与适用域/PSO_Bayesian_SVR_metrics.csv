@@ -1,0 +1,4 @@
+﻿Model,Modeling_R2,Tuning_R2,Modeling_RMSE,Tuning_RMSE
+RBF,0.8940,0.9067,0.2615,0.5940
+RBF+Poly,0.9587,0.9433,0.1632,0.4632
+RBF+Poly+Sigmoid,0.999998,0.9562,0.00107,0.4069

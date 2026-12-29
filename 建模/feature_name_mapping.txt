@@ -1,0 +1,258 @@
+=== 特征名称映射 ===
+原始名称 -> 清洗后名称
+Final heat of formation -> Final heat of formation
+Final heat of formation / # of atoms -> Final heat of formation / # of atoms
+No. of occupied electronic levels -> No. of occupied electronic levels
+No. of occupied electronic levels / # of atoms -> No. of occupied electronic levels / # of atoms
+HOMO-1 energy -> HOMO-1 energy
+HOMO energy -> HOMO energy
+LUMO energy -> LUMO energy
+LUMO+1 energy -> LUMO+1 energy
+HOMO - LUMO energy gap -> HOMO - LUMO energy gap
+Min nucleoph. react. index for a O atom -> Min nucleoph. react. index for a O atom
+Max nucleoph. react. index for a O atom -> Max nucleoph. react. index for a O atom
+Avg nucleoph. react. index for a O atom -> Avg nucleoph. react. index for a O atom
+Min nucleoph. react. index for a N atom -> Min nucleoph. react. index for a N atom
+Max nucleoph. react. index for a N atom -> Max nucleoph. react. index for a N atom
+Avg nucleoph. react. index for a N atom -> Avg nucleoph. react. index for a N atom
+Min nucleoph. react. index for a C atom -> Min nucleoph. react. index for a C atom
+Max nucleoph. react. index for a C atom -> Max nucleoph. react. index for a C atom
+Avg nucleoph. react. index for a C atom -> Avg nucleoph. react. index for a C atom
+Min electroph. react. index for a O atom -> Min electroph. react. index for a O atom
+Max electroph. react. index for a O atom -> Max electroph. react. index for a O atom
+Avg electroph. react. index for a O atom -> Avg electroph. react. index for a O atom
+Min electroph. react. index for a N atom -> Min electroph. react. index for a N atom
+Max electroph. react. index for a N atom -> Max electroph. react. index for a N atom
+Avg electroph. react. index for a N atom -> Avg electroph. react. index for a N atom
+Min electroph. react. index for a C atom -> Min electroph. react. index for a C atom
+Max electroph. react. index for a C atom -> Max electroph. react. index for a C atom
+Avg electroph. react. index for a C atom -> Avg electroph. react. index for a C atom
+Min 1-electron react. index for a O atom -> Min 1-electron react. index for a O atom
+Max 1-electron react. index for a O atom -> Max 1-electron react. index for a O atom
+Avg 1-electron react. index for a O atom -> Avg 1-electron react. index for a O atom
+Min 1-electron react. index for a N atom -> Min 1-electron react. index for a N atom
+Max 1-electron react. index for a N atom -> Max 1-electron react. index for a N atom
+Avg 1-electron react. index for a N atom -> Avg 1-electron react. index for a N atom
+Min 1-electron react. index for a C atom -> Min 1-electron react. index for a C atom
+Max 1-electron react. index for a C atom -> Max 1-electron react. index for a C atom
+Avg 1-electron react. index for a C atom -> Avg 1-electron react. index for a C atom
+Max net atomic charge for a O atom -> Max net atomic charge for a O atom
+Min net atomic charge for a O atom -> Min net atomic charge for a O atom
+Max net atomic charge for a N atom -> Max net atomic charge for a N atom
+Min net atomic charge for a N atom -> Min net atomic charge for a N atom
+Max net atomic charge for a C atom -> Max net atomic charge for a C atom
+Min net atomic charge for a C atom -> Min net atomic charge for a C atom
+Max net atomic charge for a H atom -> Max net atomic charge for a H atom
+Min net atomic charge for a H atom -> Min net atomic charge for a H atom
+Max net atomic charge -> Max net atomic charge
+Min net atomic charge -> Min net atomic charge
+Tot point-charge comp. of the molecular dipole -> Tot point-charge comp. of the molecular dipole
+Tot hybridization comp. of the molecular dipole -> Tot hybridization comp. of the molecular dipole
+Tot dipole of the molecule -> Tot dipole of the molecule
+Image of the Onsager-Kirkwood solvation energy -> Image of the Onsager-Kirkwood solvation energy
+TMSA Total molecular surface area [Quantum-Chemical PC] -> TMSA Total molecular surface area _Quantum-Chemical PC_
+PPSA-1 Partial positive surface area [Quantum-Chemical PC] -> PPSA-1 Partial positive surface area _Quantum-Chemical PC_
+PNSA-1 Partial negative surface area [Quantum-Chemical PC] -> PNSA-1 Partial negative surface area _Quantum-Chemical PC_
+DPSA-1 Difference in CPSAs (PPSA1-PNSA1) [Quantum-Chemical PC] -> DPSA-1 Difference in CPSAs (PPSA1-PNSA1) _Quantum-Chemical PC_
+FPSA-1 Fractional PPSA (PPSA-1/TMSA) [Quantum-Chemical PC] -> FPSA-1 Fractional PPSA (PPSA-1/TMSA) _Quantum-Chemical PC_
+FNSA-1 Fractional PNSA (PNSA-1/TMSA) [Quantum-Chemical PC] -> FNSA-1 Fractional PNSA (PNSA-1/TMSA) _Quantum-Chemical PC_
+WPSA-1 Weighted PPSA (PPSA1*TMSA/1000) [Quantum-Chemical PC] -> WPSA-1 Weighted PPSA (PPSA1*TMSA/1000) _Quantum-Chemical PC_
+WNSA-1 Weighted PNSA (PNSA1*TMSA/1000) [Quantum-Chemical PC] -> WNSA-1 Weighted PNSA (PNSA1*TMSA/1000) _Quantum-Chemical PC_
+PPSA-2 Total charge weighted PPSA [Quantum-Chemical PC] -> PPSA-2 Total charge weighted PPSA _Quantum-Chemical PC_
+PNSA-2 Total charge weighted PNSA [Quantum-Chemical PC] -> PNSA-2 Total charge weighted PNSA _Quantum-Chemical PC_
+DPSA-2 Difference in CPSAs (PPSA2-PNSA2) [Quantum-Chemical PC] -> DPSA-2 Difference in CPSAs (PPSA2-PNSA2) _Quantum-Chemical PC_
+FPSA-2 Fractional PPSA (PPSA-2/TMSA) [Quantum-Chemical PC] -> FPSA-2 Fractional PPSA (PPSA-2/TMSA) _Quantum-Chemical PC_
+FNSA-2 Fractional PNSA (PNSA-2/TMSA) [Quantum-Chemical PC] -> FNSA-2 Fractional PNSA (PNSA-2/TMSA) _Quantum-Chemical PC_
+WPSA-2 Weighted PPSA (PPSA2*TMSA/1000) [Quantum-Chemical PC] -> WPSA-2 Weighted PPSA (PPSA2*TMSA/1000) _Quantum-Chemical PC_
+WNSA-2 Weighted PNSA (PNSA2*TMSA/1000) [Quantum-Chemical PC] -> WNSA-2 Weighted PNSA (PNSA2*TMSA/1000) _Quantum-Chemical PC_
+PPSA-3 Atomic charge weighted PPSA [Quantum-Chemical PC] -> PPSA-3 Atomic charge weighted PPSA _Quantum-Chemical PC_
+PNSA-3 Atomic charge weighted PNSA [Quantum-Chemical PC] -> PNSA-3 Atomic charge weighted PNSA _Quantum-Chemical PC_
+DPSA-3 Difference in CPSAs (PPSA3-PNSA3) [Quantum-Chemical PC] -> DPSA-3 Difference in CPSAs (PPSA3-PNSA3) _Quantum-Chemical PC_
+FPSA-3 Fractional PPSA (PPSA-3/TMSA) [Quantum-Chemical PC] -> FPSA-3 Fractional PPSA (PPSA-3/TMSA) _Quantum-Chemical PC_
+FNSA-3 Fractional PNSA (PNSA-3/TMSA) [Quantum-Chemical PC] -> FNSA-3 Fractional PNSA (PNSA-3/TMSA) _Quantum-Chemical PC_
+WPSA-3 Weighted PPSA (PPSA3*TMSA/1000) [Quantum-Chemical PC] -> WPSA-3 Weighted PPSA (PPSA3*TMSA/1000) _Quantum-Chemical PC_
+WNSA-3 Weighted PNSA (PNSA3*TMSA/1000) [Quantum-Chemical PC] -> WNSA-3 Weighted PNSA (PNSA3*TMSA/1000) _Quantum-Chemical PC_
+RPCG Relative positive charge (QMPOS/QTPLUS) [Quantum-Chemical PC] -> RPCG Relative positive charge (QMPOS/QTPLUS) _Quantum-Chemical PC_
+RPCS Relative positive charged SA (SAMPOS*RPCG) [Quantum-Chemical PC] -> RPCS Relative positive charged SA (SAMPOS*RPCG) _Quantum-Chemical PC_
+RNCG Relative negative charge (QMNEG/QTMINUS) [Quantum-Chemical PC] -> RNCG Relative negative charge (QMNEG/QTMINUS) _Quantum-Chemical PC_
+RNCS Relative negative charged SA (SAMNEG*RNCG) [Quantum-Chemical PC] -> RNCS Relative negative charged SA (SAMNEG*RNCG) _Quantum-Chemical PC_
+HDSA H-donors surface area [Quantum-Chemical PC] -> HDSA H-donors surface area _Quantum-Chemical PC_
+FHDSA Fractional HDSA (HDSA/TMSA) [Quantum-Chemical PC] -> FHDSA Fractional HDSA (HDSA/TMSA) _Quantum-Chemical PC_
+HASA H-acceptors surface area [Quantum-Chemical PC] -> HASA H-acceptors surface area _Quantum-Chemical PC_
+FHASA Fractional HASA (HASA/TMSA) [Quantum-Chemical PC] -> FHASA Fractional HASA (HASA/TMSA) _Quantum-Chemical PC_
+HBSA H-bonding surface area [Quantum-Chemical PC] -> HBSA H-bonding surface area _Quantum-Chemical PC_
+FHBSA Fractional HBSA (HBSA/TMSA) [Quantum-Chemical PC] -> FHBSA Fractional HBSA (HBSA/TMSA) _Quantum-Chemical PC_
+HDCA H-donors charged surface area [Quantum-Chemical PC] -> HDCA H-donors charged surface area _Quantum-Chemical PC_
+FHDCA Fractional HDCA (HDCA/TMSA) [Quantum-Chemical PC] -> FHDCA Fractional HDCA (HDCA/TMSA) _Quantum-Chemical PC_
+HACA H-acceptors charged surface area [Quantum-Chemical PC] -> HACA H-acceptors charged surface area _Quantum-Chemical PC_
+FHACA Fractional HACA (HACA/TMSA) [Quantum-Chemical PC] -> FHACA Fractional HACA (HACA/TMSA) _Quantum-Chemical PC_
+HBCA H-bonding charged surface area [Quantum-Chemical PC] -> HBCA H-bonding charged surface area _Quantum-Chemical PC_
+FHBCA Fractional HBSA (HBSA/TMSA) [Quantum-Chemical PC] -> FHBCA Fractional HBSA (HBSA/TMSA) _Quantum-Chemical PC_
+min(#HA  #HD) [Quantum-Chemical PC] -> min(#HA  #HD) _Quantum-Chemical PC_
+count of H-acceptor sites [Quantum-Chemical PC] -> count of H-acceptor sites _Quantum-Chemical PC_
+count of H-donors sites [Quantum-Chemical PC] -> count of H-donors sites _Quantum-Chemical PC_
+HA dependent HDSA-1 [Quantum-Chemical PC] -> HA dependent HDSA-1 _Quantum-Chemical PC_
+HA dependent HDSA-1/TMSA [Quantum-Chemical PC] -> HA dependent HDSA-1/TMSA _Quantum-Chemical PC_
+HA dependent HDSA-2 [Quantum-Chemical PC] -> HA dependent HDSA-2 _Quantum-Chemical PC_
+HA dependent HDSA-2/TMSA [Quantum-Chemical PC] -> HA dependent HDSA-2/TMSA _Quantum-Chemical PC_
+HA dependent HDSA-2/SQRT(TMSA) [Quantum-Chemical PC] -> HA dependent HDSA-2/SQRT(TMSA) _Quantum-Chemical PC_
+HA dependent HDCA-1 [Quantum-Chemical PC] -> HA dependent HDCA-1 _Quantum-Chemical PC_
+HA dependent HDCA-1/TMSA [Quantum-Chemical PC] -> HA dependent HDCA-1/TMSA _Quantum-Chemical PC_
+HA dependent HDCA-2 [Quantum-Chemical PC] -> HA dependent HDCA-2 _Quantum-Chemical PC_
+HA dependent HDCA-2/TMSA [Quantum-Chemical PC] -> HA dependent HDCA-2/TMSA _Quantum-Chemical PC_
+HA dependent HDCA-2/SQRT(TMSA) [Quantum-Chemical PC] -> HA dependent HDCA-2/SQRT(TMSA) _Quantum-Chemical PC_
+HASA-1 [Quantum-Chemical PC] -> HASA-1 _Quantum-Chemical PC_
+HASA-1/TMSA [Quantum-Chemical PC] -> HASA-1/TMSA _Quantum-Chemical PC_
+HASA-2 [Quantum-Chemical PC] -> HASA-2 _Quantum-Chemical PC_
+HASA-2/TMSA [Quantum-Chemical PC] -> HASA-2/TMSA _Quantum-Chemical PC_
+HASA-2/SQRT(TMSA) [Quantum-Chemical PC] -> HASA-2/SQRT(TMSA) _Quantum-Chemical PC_
+HACA-1 [Quantum-Chemical PC] -> HACA-1 _Quantum-Chemical PC_
+HACA-1/TMSA [Quantum-Chemical PC] -> HACA-1/TMSA _Quantum-Chemical PC_
+HACA-2 [Quantum-Chemical PC] -> HACA-2 _Quantum-Chemical PC_
+HACA-2/TMSA [Quantum-Chemical PC] -> HACA-2/TMSA _Quantum-Chemical PC_
+HACA-2/SQRT(TMSA) [Quantum-Chemical PC] -> HACA-2/SQRT(TMSA) _Quantum-Chemical PC_
+Min atomic orbital electronic population -> Min atomic orbital electronic population
+Max atomic orbital electronic population -> Max atomic orbital electronic population
+Max SIGMA-SIGMA bond order -> Max SIGMA-SIGMA bond order
+Max SIGMA-PI bond order -> Max SIGMA-PI bond order
+Max PI-PI bond order -> Max PI-PI bond order
+Max bonding contribution of a MO -> Max bonding contribution of a MO
+Max antibonding contribution of a MO -> Max antibonding contribution of a MO
+Min valency of a O atom -> Min valency of a O atom
+Max valency of a O atom -> Max valency of a O atom
+Avg valency of a O atom -> Avg valency of a O atom
+Min (>0.1) bond order of a O atom -> Min (_0.1) bond order of a O atom
+Max bond order of a O atom -> Max bond order of a O atom
+Avg bond order of a O atom -> Avg bond order of a O atom
+Min valency of a N atom -> Min valency of a N atom
+Max valency of a N atom -> Max valency of a N atom
+Avg valency of a N atom -> Avg valency of a N atom
+Min (>0.1) bond order of a N atom -> Min (_0.1) bond order of a N atom
+Max bond order of a N atom -> Max bond order of a N atom
+Avg bond order of a N atom -> Avg bond order of a N atom
+Min valency of a C atom -> Min valency of a C atom
+Max valency of a C atom -> Max valency of a C atom
+Avg valency of a C atom -> Avg valency of a C atom
+Min (>0.1) bond order of a C atom -> Min (_0.1) bond order of a C atom
+Max bond order of a C atom -> Max bond order of a C atom
+Avg bond order of a C atom -> Avg bond order of a C atom
+Min valency of a H atom -> Min valency of a H atom
+Max valency of a H atom -> Max valency of a H atom
+Avg valency of a H atom -> Avg valency of a H atom
+Min (>0.1) bond order of a H atom -> Min (_0.1) bond order of a H atom
+Max bond order of a H atom -> Max bond order of a H atom
+Avg bond order of a H atom -> Avg bond order of a H atom
+Min e-e repulsion for a O atom -> Min e-e repulsion for a O atom
+Max e-e repulsion for a O atom -> Max e-e repulsion for a O atom
+Min e-n attraction for a O atom -> Min e-n attraction for a O atom
+Max e-n attraction for a O atom -> Max e-n attraction for a O atom
+Min atomic state energy for a O atom -> Min atomic state energy for a O atom
+Max atomic state energy for a O atom -> Max atomic state energy for a O atom
+Min e-e repulsion for a N atom -> Min e-e repulsion for a N atom
+Max e-e repulsion for a N atom -> Max e-e repulsion for a N atom
+Min e-n attraction for a N atom -> Min e-n attraction for a N atom
+Max e-n attraction for a N atom -> Max e-n attraction for a N atom
+Min atomic state energy for a N atom -> Min atomic state energy for a N atom
+Max atomic state energy for a N atom -> Max atomic state energy for a N atom
+Min e-e repulsion for a C atom -> Min e-e repulsion for a C atom
+Max e-e repulsion for a C atom -> Max e-e repulsion for a C atom
+Min e-n attraction for a C atom -> Min e-n attraction for a C atom
+Max e-n attraction for a C atom -> Max e-n attraction for a C atom
+Min atomic state energy for a C atom -> Min atomic state energy for a C atom
+Max atomic state energy for a C atom -> Max atomic state energy for a C atom
+Min e-e repulsion for a H atom -> Min e-e repulsion for a H atom
+Max e-e repulsion for a H atom -> Max e-e repulsion for a H atom
+Min e-n attraction for a H atom -> Min e-n attraction for a H atom
+Max e-n attraction for a H atom -> Max e-n attraction for a H atom
+Min atomic state energy for a H atom -> Min atomic state energy for a H atom
+Max atomic state energy for a H atom -> Max atomic state energy for a H atom
+Min resonance energy for a C-N bond -> Min resonance energy for a C-N bond
+Max resonance energy for a C-N bond -> Max resonance energy for a C-N bond
+Min exchange energy for a C-N bond -> Min exchange energy for a C-N bond
+Max exchange energy for a C-N bond -> Max exchange energy for a C-N bond
+Min e-e repulsion for a C-N bond -> Min e-e repulsion for a C-N bond
+Max e-e repulsion for a C-N bond -> Max e-e repulsion for a C-N bond
+Min e-n attraction for a C-N bond -> Min e-n attraction for a C-N bond
+Max e-n attraction for a C-N bond -> Max e-n attraction for a C-N bond
+Min n-n repulsion for a C-N bond -> Min n-n repulsion for a C-N bond
+Max n-n repulsion for a C-N bond -> Max n-n repulsion for a C-N bond
+Min coulombic interaction for a C-N bond -> Min coulombic interaction for a C-N bond
+Max coulombic interaction for a C-N bond -> Max coulombic interaction for a C-N bond
+Min total interaction for a C-N bond -> Min total interaction for a C-N bond
+Max total interaction for a C-N bond -> Max total interaction for a C-N bond
+Min resonance energy for a C-C bond -> Min resonance energy for a C-C bond
+Max resonance energy for a C-C bond -> Max resonance energy for a C-C bond
+Min exchange energy for a C-C bond -> Min exchange energy for a C-C bond
+Max exchange energy for a C-C bond -> Max exchange energy for a C-C bond
+Min e-e repulsion for a C-C bond -> Min e-e repulsion for a C-C bond
+Max e-e repulsion for a C-C bond -> Max e-e repulsion for a C-C bond
+Min e-n attraction for a C-C bond -> Min e-n attraction for a C-C bond
+Max e-n attraction for a C-C bond -> Max e-n attraction for a C-C bond
+Min n-n repulsion for a C-C bond -> Min n-n repulsion for a C-C bond
+Max n-n repulsion for a C-C bond -> Max n-n repulsion for a C-C bond
+Min coulombic interaction for a C-C bond -> Min coulombic interaction for a C-C bond
+Max coulombic interaction for a C-C bond -> Max coulombic interaction for a C-C bond
+Min total interaction for a C-C bond -> Min total interaction for a C-C bond
+Max total interaction for a C-C bond -> Max total interaction for a C-C bond
+Min resonance energy for a C-O bond -> Min resonance energy for a C-O bond
+Max resonance energy for a C-O bond -> Max resonance energy for a C-O bond
+Min exchange energy for a C-O bond -> Min exchange energy for a C-O bond
+Max exchange energy for a C-O bond -> Max exchange energy for a C-O bond
+Min e-e repulsion for a C-O bond -> Min e-e repulsion for a C-O bond
+Max e-e repulsion for a C-O bond -> Max e-e repulsion for a C-O bond
+Min e-n attraction for a C-O bond -> Min e-n attraction for a C-O bond
+Max e-n attraction for a C-O bond -> Max e-n attraction for a C-O bond
+Min n-n repulsion for a C-O bond -> Min n-n repulsion for a C-O bond
+Max n-n repulsion for a C-O bond -> Max n-n repulsion for a C-O bond
+Min coulombic interaction for a C-O bond -> Min coulombic interaction for a C-O bond
+Max coulombic interaction for a C-O bond -> Max coulombic interaction for a C-O bond
+Min total interaction for a C-O bond -> Min total interaction for a C-O bond
+Max total interaction for a C-O bond -> Max total interaction for a C-O bond
+Min resonance energy for a C-H bond -> Min resonance energy for a C-H bond
+Max resonance energy for a C-H bond -> Max resonance energy for a C-H bond
+Min exchange energy for a C-H bond -> Min exchange energy for a C-H bond
+Max exchange energy for a C-H bond -> Max exchange energy for a C-H bond
+Min e-e repulsion for a C-H bond -> Min e-e repulsion for a C-H bond
+Max e-e repulsion for a C-H bond -> Max e-e repulsion for a C-H bond
+Min e-n attraction for a C-H bond -> Min e-n attraction for a C-H bond
+Max e-n attraction for a C-H bond -> Max e-n attraction for a C-H bond
+Min n-n repulsion for a C-H bond -> Min n-n repulsion for a C-H bond
+Max n-n repulsion for a C-H bond -> Max n-n repulsion for a C-H bond
+Min coulombic interaction for a C-H bond -> Min coulombic interaction for a C-H bond
+Max coulombic interaction for a C-H bond -> Max coulombic interaction for a C-H bond
+Min total interaction for a C-H bond -> Min total interaction for a C-H bond
+Max total interaction for a C-H bond -> Max total interaction for a C-H bond
+Min resonance energy for a H-N bond -> Min resonance energy for a H-N bond
+Max resonance energy for a H-N bond -> Max resonance energy for a H-N bond
+Min exchange energy for a H-N bond -> Min exchange energy for a H-N bond
+Max exchange energy for a H-N bond -> Max exchange energy for a H-N bond
+Min e-e repulsion for a H-N bond -> Min e-e repulsion for a H-N bond
+Max e-e repulsion for a H-N bond -> Max e-e repulsion for a H-N bond
+Min e-n attraction for a H-N bond -> Min e-n attraction for a H-N bond
+Max e-n attraction for a H-N bond -> Max e-n attraction for a H-N bond
+Min n-n repulsion for a H-N bond -> Min n-n repulsion for a H-N bond
+Max n-n repulsion for a H-N bond -> Max n-n repulsion for a H-N bond
+Min coulombic interaction for a H-N bond -> Min coulombic interaction for a H-N bond
+Max coulombic interaction for a H-N bond -> Max coulombic interaction for a H-N bond
+Min total interaction for a H-N bond -> Min total interaction for a H-N bond
+Max total interaction for a H-N bond -> Max total interaction for a H-N bond
+Tot molecular 1-center E-N attraction -> Tot molecular 1-center E-N attraction
+Tot molecular 1-center E-N attraction / # of atoms -> Tot molecular 1-center E-N attraction / # of atoms
+Tot molecular 1-center E-E repulsion -> Tot molecular 1-center E-E repulsion
+Tot molecular 1-center E-E repulsion / # of atoms -> Tot molecular 1-center E-E repulsion / # of atoms
+Tot molecular 2-center resonance energy -> Tot molecular 2-center resonance energy
+Tot molecular 2-center resonance energy / # of atoms -> Tot molecular 2-center resonance energy / # of atoms
+Tot molecular 2-center exchange energy -> Tot molecular 2-center exchange energy
+Tot molecular 2-center exchange energy / # of atoms -> Tot molecular 2-center exchange energy / # of atoms
+Tot molecular electrostatic interaction -> Tot molecular electrostatic interaction
+Tot molecular electrostatic interaction / # of atoms -> Tot molecular electrostatic interaction / # of atoms
+Principal moment of inertia A -> Principal moment of inertia A
+Principal moment of inertia A / # of atoms -> Principal moment of inertia A / # of atoms
+Principal moment of inertia B -> Principal moment of inertia B
+Principal moment of inertia B / # of atoms -> Principal moment of inertia B / # of atoms
+Principal moment of inertia C -> Principal moment of inertia C
+Principal moment of inertia C / # of atoms -> Principal moment of inertia C / # of atoms
+ALFA polarizability (DIP) -> ALFA polarizability (DIP)
+1X BETA polarizability (DIP) -> 1X BETA polarizability (DIP)
+(1/2)X BETA polarizability (DIP) -> (1/2)X BETA polarizability (DIP)
+1X GAMMA polarizability (DIP) -> 1X GAMMA polarizability (DIP)

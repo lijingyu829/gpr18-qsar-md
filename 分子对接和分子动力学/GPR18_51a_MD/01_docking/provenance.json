@@ -1,0 +1,18 @@
+{
+  "source_51a": "/mnt/d/24321/QSAR/分子对接/Autodock/51a.sdf",
+  "source_paper_receptor": "/mnt/d/24321/QSAR/分子对接/GPR18_51_MD/03_complex/paper_reference/jm3c02423_si_002.pdb",
+  "smiles": "CCn1c(=O)[nH]c2nc(NCCc3c[nH]c4ccccc34)n(Cc3ccc(F)cc3)c2c1=O",
+  "formula": "C24H23FN6O2",
+  "molecular_weight": 446.48599999999976,
+  "formal_charge": 0,
+  "rdkit_seed": 20261017,
+  "docking_box_angstrom": {
+    "center_x": -8.756242424242425,
+    "center_y": 18.077151515151517,
+    "center_z": -5.265818181818181,
+    "size_x": 24.0,
+    "size_y": 24.0,
+    "size_z": 24.0
+  },
+  "note": "Exploratory pose preparation; protein/ligand protonation and MD topology require separate validation."
+}

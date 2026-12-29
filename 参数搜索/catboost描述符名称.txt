@@ -1,0 +1,5 @@
+LUMO energy
+Min nucleoph. react. index for a O atom
+Min electroph. react. index for a O atom
+Min electroph. react. index for a N atom
+HASA-2 [Quantum-Chemical PC]

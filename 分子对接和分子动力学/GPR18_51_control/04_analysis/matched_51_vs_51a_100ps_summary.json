@@ -1,0 +1,54 @@
+{
+  "51": {
+    "frames_100ps": 1001,
+    "late_80to100": {
+      "protein_mean": 2.2009668933402846,
+      "ligand_mean": 2.0403393978510085,
+      "contacts_mean": 57.53233830845771
+    },
+    "late_contact_min": 33,
+    "late_zero_contact_frames": 0,
+    "early_0to20_contact_mean": 76.37810945273633,
+    "late_80to90_contact_mean": 56.22,
+    "late_90to100_contact_mean": 58.83168316831683
+  },
+  "51a_rep1": {
+    "frames_100ps": 1001,
+    "late_80to100": {
+      "protein_mean": 2.562681507462687,
+      "ligand_mean": 4.31958111442786,
+      "contacts_mean": 65.7363184079602
+    },
+    "late_contact_min": 40,
+    "late_zero_contact_frames": 0,
+    "early_0to20_contact_mean": 79.86567164179104,
+    "late_80to90_contact_mean": 68.48,
+    "late_90to100_contact_mean": 63.01980198019802
+  },
+  "51a_rep2": {
+    "frames_100ps": 1001,
+    "late_80to100": {
+      "protein_mean": 2.9054441542288556,
+      "ligand_mean": 2.639030169154229,
+      "contacts_mean": 69.90547263681592
+    },
+    "late_contact_min": 40,
+    "late_zero_contact_frames": 0,
+    "early_0to20_contact_mean": 66.07462686567165,
+    "late_80to90_contact_mean": 69.85,
+    "late_90to100_contact_mean": 69.96039603960396
+  },
+  "51a_rep3": {
+    "frames_100ps": 1001,
+    "late_80to100": {
+      "protein_mean": 2.724185721393035,
+      "ligand_mean": 4.7513648805970154,
+      "contacts_mean": 81.01492537313433
+    },
+    "late_contact_min": 55,
+    "late_zero_contact_frames": 0,
+    "early_0to20_contact_mean": 74.88557213930348,
+    "late_80to90_contact_mean": 77.75,
+    "late_90to100_contact_mean": 84.24752475247524
+  }
+}

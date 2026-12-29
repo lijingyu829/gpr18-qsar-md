@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.xtc
+*.tpr
+*.cpt
+*.edr
+
+/分子对接和分子动力学/GPR18_51_MD/03_complex/paper_reference/jm3c02423_si_002.pdb
+/分子对接和分子动力学/GPR18_51a_MD/01_docking/GPR18_paper_homology_receptor.pdb
+/分子对接和分子动力学/GPR18_51a_MD/01_docking/GPR18_paper_receptor.pdbqt

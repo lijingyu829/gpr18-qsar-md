@@ -1,0 +1,11 @@
+# Import inventory for the supplied QSAR scripts. This is not a tested lockfile.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+xgboost
+catboost
+bayesian-optimization
+chardet
+joblib

@@ -1,0 +1,239 @@
+{
+  "source": "three completed 100 ns GPR18–51a production runs, original Linux XTC/TPR",
+  "window_ns": [
+    80,
+    100
+  ],
+  "interval_ps": 100,
+  "frames_per_replicate": 201,
+  "alignment": "all 278 receptor C-alpha atoms to replicate 1 final frame",
+  "pocket_fit_sensitivity": {
+    "definition": "receptor CA atoms within 15 A of ligand heavy atoms in replicate 1 final frame",
+    "CA_count": 124,
+    "clusters_at_2A": 3,
+    "cluster_composition": [
+      {
+        "cluster": 1,
+        "frames": 201,
+        "counts": {
+          "rep1": 201,
+          "rep2": 0,
+          "rep3": 0
+        }
+      },
+      {
+        "cluster": 2,
+        "frames": 201,
+        "counts": {
+          "rep1": 0,
+          "rep2": 201,
+          "rep3": 0
+        }
+      },
+      {
+        "cluster": 3,
+        "frames": 201,
+        "counts": {
+          "rep1": 0,
+          "rep2": 0,
+          "rep3": 201
+        }
+      }
+    ]
+  },
+  "pose_atoms": "33 ligand heavy atoms, same topology and atom order in each repeat",
+  "cluster_method": "average-linkage, receptor-aligned ligand positional RMSD, no ligand refit",
+  "cluster_cutoff_A": 2.0,
+  "clusters_at_1p5_2_2p5_3A": {
+    "1.5": 5,
+    "2.0": 3,
+    "2.5": 3,
+    "3.0": 3
+  },
+  "pose_pairwise_median_RMSD_A": {
+    "rep1_rep1": 1.093,
+    "rep1_rep2": 5.165,
+    "rep1_rep3": 5.45,
+    "rep2_rep2": 0.761,
+    "rep2_rep3": 4.149,
+    "rep3_rep3": 1.149
+  },
+  "clusters": [
+    {
+      "cluster": 1,
+      "frames": 201,
+      "fraction": 0.3333,
+      "counts": {
+        "rep1": 201,
+        "rep2": 0,
+        "rep3": 0
+      },
+      "medoid_replicate": 1,
+      "medoid_frame": 9210,
+      "medoid_time_ns": 92.1,
+      "within_cluster_mean_RMSD_A": 1.082
+    },
+    {
+      "cluster": 2,
+      "frames": 201,
+      "fraction": 0.3333,
+      "counts": {
+        "rep1": 0,
+        "rep2": 201,
+        "rep3": 0
+      },
+      "medoid_replicate": 2,
+      "medoid_frame": 9510,
+      "medoid_time_ns": 95.1,
+      "within_cluster_mean_RMSD_A": 0.783
+    },
+    {
+      "cluster": 3,
+      "frames": 201,
+      "fraction": 0.3333,
+      "counts": {
+        "rep1": 0,
+        "rep2": 0,
+        "rep3": 201
+      },
+      "medoid_replicate": 3,
+      "medoid_frame": 8510,
+      "medoid_time_ns": 85.1,
+      "within_cluster_mean_RMSD_A": 1.172
+    }
+  ],
+  "hbond_definition": "N/O/S donor with bonded H; O acceptor or N acceptor with charge <= -0.3 and no bonded H; donor–acceptor <= 3.5 A; D-H-A >= 150 degrees; minimum-image PBC",
+  "hbond_occupancy": {
+    "rep1": {
+      "mean_bonds_per_frame": 0.925,
+      "fraction_frames_any_hbond": 0.816,
+      "key_residue_frame_occupancy": {
+        "THR83": 0.0,
+        "LYS156": 0.0,
+        "ILE157": 0.0,
+        "ARG173": 0.114,
+        "PHE230": 0.0,
+        "SER245": 0.0,
+        "THR254": 0.0,
+        "MET257": 0.0
+      }
+    },
+    "rep2": {
+      "mean_bonds_per_frame": 1.886,
+      "fraction_frames_any_hbond": 0.99,
+      "key_residue_frame_occupancy": {
+        "THR83": 0.0,
+        "LYS156": 0.134,
+        "ILE157": 0.0,
+        "ARG173": 0.0,
+        "PHE230": 0.0,
+        "SER245": 0.0,
+        "THR254": 0.716,
+        "MET257": 0.0
+      }
+    },
+    "rep3": {
+      "mean_bonds_per_frame": 1.164,
+      "fraction_frames_any_hbond": 0.821,
+      "key_residue_frame_occupancy": {
+        "THR83": 0.0,
+        "LYS156": 0.0,
+        "ILE157": 0.0,
+        "ARG173": 0.124,
+        "PHE230": 0.0,
+        "SER245": 0.0,
+        "THR254": 0.0,
+        "MET257": 0.0
+      }
+    }
+  },
+  "rmsf_definition": "per-run 80–100 ns receptor C-alpha RMSF after receptor C-alpha fitting",
+  "rmsf_key_residues_A": {
+    "THR83": [
+      0.448,
+      0.408,
+      0.497
+    ],
+    "LYS156": [
+      0.567,
+      0.63,
+      0.478
+    ],
+    "ILE157": [
+      0.511,
+      0.548,
+      0.462
+    ],
+    "ARG173": [
+      0.485,
+      0.451,
+      0.851
+    ],
+    "PHE230": [
+      0.506,
+      0.39,
+      0.579
+    ],
+    "SER245": [
+      0.77,
+      0.651,
+      0.784
+    ],
+    "THR254": [
+      0.608,
+      0.444,
+      0.495
+    ],
+    "MET257": [
+      0.514,
+      0.507,
+      0.474
+    ]
+  },
+  "local_membrane_definition": "P31 upper-minus-lower mean z within XY annuli around protein residues 50–260 CA center; requires >=5 P31 per leaflet per frame",
+  "local_membrane": {
+    "rep1": {
+      "inner_2p5to4_nm": {
+        "valid_frames": 201,
+        "mean_gap_nm": 4.0614,
+        "minimum_leaflet_count": 42
+      },
+      "outer_4to5p5_nm": {
+        "valid_frames": 201,
+        "mean_gap_nm": 4.0428,
+        "minimum_leaflet_count": 59
+      }
+    },
+    "rep2": {
+      "inner_2p5to4_nm": {
+        "valid_frames": 201,
+        "mean_gap_nm": 4.1661,
+        "minimum_leaflet_count": 40
+      },
+      "outer_4to5p5_nm": {
+        "valid_frames": 201,
+        "mean_gap_nm": 4.0911,
+        "minimum_leaflet_count": 58
+      }
+    },
+    "rep3": {
+      "inner_2p5to4_nm": {
+        "valid_frames": 201,
+        "mean_gap_nm": 4.1845,
+        "minimum_leaflet_count": 39
+      },
+      "outer_4to5p5_nm": {
+        "valid_frames": 201,
+        "mean_gap_nm": 4.129,
+        "minimum_leaflet_count": 62
+      }
+    }
+  },
+  "ligand_max_bond_length_A": 1.653,
+  "limitations": [
+    "Late-window clustering is cutoff-dependent and does not by itself prove kinetic or thermodynamic convergence.",
+    "Hydrogen-bond occupancy is geometric and sensitive to acceptor assignment and ligand protonation.",
+    "The selected neutral ligand topology has no formal ion pair; contact distances must not be called salt bridges.",
+    "P31 layer spacing is a headgroup metric, not hydrophobic membrane thickness."
+  ]
+}

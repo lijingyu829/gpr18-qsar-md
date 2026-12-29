@@ -1,0 +1,15 @@
+; First quality gate for the newly built GPR18-51 membrane system
+integrator              = steep
+emtol                   = 500.0
+emstep                  = 0.01
+nsteps                  = 50000
+cutoff-scheme           = Verlet
+nstlist                 = 20
+rlist                   = 1.0
+coulombtype             = PME
+rcoulomb                = 1.0
+rvdw                    = 1.0
+DispCorr                = EnerPres
+constraints             = none
+nstenergy               = 100
+nstlog                  = 100

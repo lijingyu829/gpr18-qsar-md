@@ -1,0 +1,11 @@
+C:\docking\51a.hin	C:\docking\51a.mno
+C:\docking\51d.hin	C:\docking\51d.mno
+C:\docking\51e.hin	C:\docking\51e.mno
+C:\docking\51i.hin	C:\docking\51i.mno
+C:\docking\51l.hin	C:\docking\51l.mno
+C:\docking\51p.hin	C:\docking\51p.mno
+C:\docking\51k.hin	C:\docking\51k.mno
+C:\docking\51n.hin	C:\docking\51n.mno
+C:\docking\51t.hin	C:\docking\51t.mno
+C:\docking\51u.hin	C:\docking\51u.mno
+C:\docking\51z.hin	C:\docking\51z.mno

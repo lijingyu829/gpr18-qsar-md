@@ -1,0 +1,67 @@
+{
+  "window_ns": [
+    80,
+    100
+  ],
+  "sampling_ps": 100,
+  "definition": {
+    "Rg": "GROMACS gmx gyrate, Protein selection, mass weighting",
+    "SASA": "GROMACS gmx sasa, Protein surface/output, default 0.14 nm probe, 24 dots per sphere; protein-only geometric surface, excludes ligand/lipid occlusion"
+  },
+  "51": {
+    "Rg_nm": {
+      "mean": 2.102758298507463,
+      "frame_sd": 0.006925266543639155,
+      "80to90_mean": 2.1057643300000004,
+      "90to100_mean": 2.0997820297029706
+    },
+    "protein_only_SASA_nm2": {
+      "mean": 167.84849253731346,
+      "frame_sd": 2.1398664236802327,
+      "80to90_mean": 167.51797000000002,
+      "90to100_mean": 168.1757425742574
+    }
+  },
+  "51a_rep1": {
+    "Rg_nm": {
+      "mean": 2.0924100995024877,
+      "frame_sd": 0.007539286013280676,
+      "80to90_mean": 2.09206971,
+      "90to100_mean": 2.0927471188118814
+    },
+    "protein_only_SASA_nm2": {
+      "mean": 168.85097512437812,
+      "frame_sd": 2.4891629947390173,
+      "80to90_mean": 170.01505999999998,
+      "90to100_mean": 167.69841584158416
+    }
+  },
+  "51a_rep2": {
+    "Rg_nm": {
+      "mean": 2.102414855721393,
+      "frame_sd": 0.0053213283796510556,
+      "80to90_mean": 2.10366723,
+      "90to100_mean": 2.1011748811881192
+    },
+    "protein_only_SASA_nm2": {
+      "mean": 162.48157711442786,
+      "frame_sd": 2.1782907049504745,
+      "80to90_mean": 162.52265,
+      "90to100_mean": 162.44091089108915
+    }
+  },
+  "51a_rep3": {
+    "Rg_nm": {
+      "mean": 2.077299497512438,
+      "frame_sd": 0.008030205694205072,
+      "80to90_mean": 2.0820789500000005,
+      "90to100_mean": 2.0725673663366337
+    },
+    "protein_only_SASA_nm2": {
+      "mean": 163.8427910447761,
+      "frame_sd": 2.101713269244738,
+      "80to90_mean": 164.68578999999997,
+      "90to100_mean": 163.00813861386138
+    }
+  }
+}

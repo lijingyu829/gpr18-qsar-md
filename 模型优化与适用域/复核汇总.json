@@ -1,0 +1,80 @@
+{
+  "samples": 51,
+  "descriptors": 5,
+  "train": 41,
+  "test": 10,
+  "test_indices_1based": [
+    3,
+    37,
+    31,
+    13,
+    35,
+    22,
+    7,
+    20,
+    27,
+    38
+  ],
+  "models": {
+    "RBF": {
+      "parameters": {
+        "C": 4000.0,
+        "epsilon": 0.001,
+        "gamma": 0.2027146443333995
+      },
+      "train_R2": 0.8939693436294671,
+      "test_R2": 0.9067274746578485,
+      "train_RMSE": 0.26148250404248363,
+      "test_RMSE": 0.5939743680285472,
+      "warning_leverage": 0.43902439024390244,
+      "inside_train": 38,
+      "inside_test": 8,
+      "max_abs_normalized_test_residual": 3.9367917248892903,
+      "max_test_leverage": 0.3255117383091728,
+      "min_train_kernel_eigenvalue": 4.957238324665304e-10
+    },
+    "RBF+Poly": {
+      "parameters": {
+        "C": 3022.7018357388943,
+        "epsilon": 0.2002495475884594,
+        "gamma": 50.0,
+        "coef0": 5.0,
+        "degree": 5,
+        "rbf_weight": 0.95,
+        "poly_weight": 0.05
+      },
+      "train_R2": 0.9587145937381643,
+      "test_R2": 0.9432705829344814,
+      "train_RMSE": 0.1631643185957706,
+      "test_RMSE": 0.46322820721906527,
+      "warning_leverage": 0.43902439024390244,
+      "inside_train": 40,
+      "inside_test": 9,
+      "max_abs_normalized_test_residual": 7.046893325944501,
+      "max_test_leverage": 0.3255117383091725,
+      "min_train_kernel_eigenvalue": 89207.98832848301
+    },
+    "RBF+Poly+Sigmoid": {
+      "parameters": {
+        "C": 8000.0,
+        "epsilon": 0.001,
+        "gamma": 0.7136902894591393,
+        "coef0": 3.345947600034735,
+        "degree": 5,
+        "rbf_weight": 0.5808471247929158,
+        "poly_weight": 0.05,
+        "sigmoid_weight": 0.36915287520708423
+      },
+      "train_R2": 0.9999982249376508,
+      "test_R2": 0.9562376538505335,
+      "train_RMSE": 0.0010698766679943324,
+      "test_RMSE": 0.40685638400601737,
+      "warning_leverage": 0.43902439024390244,
+      "inside_train": 40,
+      "inside_test": 0,
+      "max_abs_normalized_test_residual": 682.9899828005091,
+      "max_test_leverage": 0.3255117383091725,
+      "min_train_kernel_eigenvalue": 0.004267735293367123
+    }
+  }
+}

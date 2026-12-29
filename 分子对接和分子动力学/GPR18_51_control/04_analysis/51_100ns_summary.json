@@ -1,0 +1,34 @@
+{
+  "frames": 1001,
+  "last_time_ns": 100.0,
+  "sampling_ps": 100,
+  "late_80to100": {
+    "protein_CA_RMSD_A_mean": 2.2009668933402846,
+    "ligand_fit_RMSD_A_mean": 2.0403393978510085,
+    "contact_pairs_4A_mean": 57.53233830845771,
+    "contact_pairs_4A_min": 33,
+    "zero_contact_frames": 0,
+    "min_distance_A_range": [
+      2.6462976996813055,
+      3.2463692600840357
+    ],
+    "ligand_heavy_atoms_contacting_4A_mean": 23.318407960199004
+  },
+  "early_0to20": {
+    "ligand_fit_RMSD_A_mean": 1.3516791503214993,
+    "contact_pairs_4A_mean": 76.37810945273633
+  },
+  "residue_contacts_80to100": {
+    "ARG60": 0.995,
+    "TYR63": 0.9502,
+    "TYR64": 0.9055,
+    "LEU79": 0.8607,
+    "THR83": 1.0,
+    "PRO87": 0.806,
+    "LYS156": 0.9751,
+    "PHE230": 0.8458,
+    "THR254": 0.9602,
+    "MET257": 0.9652,
+    "ASN258": 1.0
+  }
+}

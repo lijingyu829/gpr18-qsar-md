@@ -1,0 +1,8 @@
+# Python imports used by docking/MD preparation and analysis; external binaries are separate.
+numpy
+scipy
+matplotlib
+rdkit
+MDAnalysis
+openmm
+ParmEd

@@ -1,0 +1,35 @@
+{
+  "0-20ns": {
+    "protein_CA_RMSD_A": 1.415535703454832,
+    "ligand_receptor_fit_RMSD_A": 1.3518953228852828,
+    "heavy_contact_pairs_4A": 76.36,
+    "min_heavy_distance_A": 2.7921358148222315,
+    "box_area_nm2": 130.80582821115203,
+    "temperature_K": 310.03932652820004,
+    "density_kg_m3": 1022.6129103172999
+  },
+  "60-80ns": {
+    "protein_CA_RMSD_A": 2.222439772429273,
+    "ligand_receptor_fit_RMSD_A": 2.220736897625946,
+    "heavy_contact_pairs_4A": 58.255,
+    "min_heavy_distance_A": 2.877518283907217
+  },
+  "80-90ns": {
+    "protein_CA_RMSD_A": 2.256792691944071,
+    "ligand_receptor_fit_RMSD_A": 2.059875557643661,
+    "heavy_contact_pairs_4A": 56.22,
+    "min_heavy_distance_A": 2.9107500439773712,
+    "box_area_nm2": 127.48219204076707,
+    "temperature_K": 310.0215736194,
+    "density_kg_m3": 1023.3521590836001
+  },
+  "90-100ns": {
+    "protein_CA_RMSD_A": 2.1456938254157443,
+    "ligand_receptor_fit_RMSD_A": 2.020996665383036,
+    "heavy_contact_pairs_4A": 58.83168316831683,
+    "min_heavy_distance_A": 2.901171931478612,
+    "box_area_nm2": 128.34744041277176,
+    "temperature_K": 310.023177844831,
+    "density_kg_m3": 1023.088207835233
+  }
+}
